@@ -1,0 +1,2 @@
+# MirusPOSWindowsInstallerFile
+this Repo Contains the MirusposWindowsInstallerFile
